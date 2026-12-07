@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One Perfect Dish: Rendang Daging Sapi (Minangkabau slow-braised beef).
+"""One Perfect Dish: Coto Makassar (South Sulawesi beef soup, peanut-thickened).
 
 Writes one concrete Indonesian recipe to /output/entry.txt.
 Gate: UTF-8 text, 1-1000 characters.
@@ -7,17 +7,17 @@ Gate: UTF-8 text, 1-1000 characters.
 
 import os
 
-RECIPE = """RENDANG DAGING SAPI - Minangkabau slow-braised beef (serves 4)
+RECIPE = """COTO MAKASSAR - South Sulawesi beef soup, peanut-thickened, serves four
 
-Ingredients: 600 g beef chuck, cut into 4 cm cubes; 400 ml coconut milk; 2 tbsp tamarind water; 1 tbsp kerisik (toasted grated coconut); 3 kaffir lime leaves; 2 daun salam (Indonesian bay leaves); 1 lemongrass stalk, bruised; 1 cinnamon stick; 2 star anise; salt.
-Spice paste: 8 shallots, 5 garlic cloves, 4 dried red chillies, 3 cm ginger, 3 cm galangal, 3 cm turmeric, 1 tsp coriander seeds.
+You need: 650 g beef shin, hacked into 3 cm chunks; 2 lemongrass stalks, bashed flat; 140 g roasted peanuts, crushed; three daun salam; a teaspoon of asam jawa; three tablespoons rice flour, 100 ml water; salt; a knob of galangal, sliced; 1200 ml water.
+Pound together: 2 tsp ground ketumbar, 7 shallots, 1 tsp cumin, 5 garlic cloves, three candlenuts, white peppercorns, a thumb of fresh turmeric.
 
-1. Blend the paste until smooth.
-2. Simmer paste in coconut milk 5 minutes, until fragrant and the oil splits.
-3. Add beef, leaves, lemongrass, cinnamon and star anise; stir to coat.
-4. Simmer on the lowest heat 2.5-3 hours, stirring every 15 minutes, until the sauce turns a dark, oily glaze and the beef is fork-tender.
-5. Stir in tamarind water, season with salt, rest 10 minutes.
-Serve with steamed rice. The beef turns mahogany-dark and meltingly tender, perfumed with lemongrass and lime leaf - the smell alone fills the house."""
+1. Pound the spice mix to a nubbly paste in a mortar.
+2. Simmer the beef forty minutes in water until a spoon sinks in easily.
+3. Fold the paste through, drop in lemongrass and galangal with daun salam, then simmer twenty minutes.
+4. Whisk in ground peanuts and rice-flour water; bubble gently ten minutes till silky.
+5. Brighten with tamarind, salt to your liking; fish out lemongrass.
+Ladle over ketupat and rice, crisp shallots scattered on top, lime halves to squeeze. Nutty, lemony, smoky - spoon after spoon, gone."""
 
 def main():
     out_dir = "/output"
